@@ -1,0 +1,8 @@
+{
+  "name": "hebrew-rtl",
+  "version": "0.1.0",
+  "description": "Right-to-left display for Hebrew lines in Claude Code messages (desktop and mobile apps)",
+  "author": { "name": "cpcaob-design" },
+  "license": "MIT",
+  "repository": "https://github.com/cpcaob-design/hebrew-rtl"
+}

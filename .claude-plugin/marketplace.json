@@ -1,0 +1,5 @@
+{
+  "name": "hebrew-rtl",
+  "owner": { "name": "cpcaob-design" },
+  "plugins": [{ "name": "hebrew-rtl", "source": "./" }]
+}
